@@ -1,13 +1,13 @@
-# File ini akan ditimpa oleh sel "Paket aplikasi Streamlit" di Colab dengan versi yang persis sama.
-numpy
-pandas
-scikit-learn
-xgboost
-lightgbm
-catboost
-tensorflow
-shap
-joblib
-openpyxl
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+xgboost==3.4.1
+lightgbm==4.6.0
+catboost==1.2.10
+tensorflow==2.21.0
+keras==3.13.2
+shap==0.54.1
+joblib==1.6.0
+openpyxl==3.1.5
 streamlit
 altair
